@@ -1,0 +1,30 @@
+[
+  {
+    "timeStart": "2024-12-15T07:30:00",
+    "timeEnd": "2024-12-15T12:00:00",
+    "origin": "Boston",
+    "destination": "New York",
+    "cost": 88.00
+  },
+  {
+    "timeStart": "2024-12-15T10:00:00",
+    "timeEnd": "2024-12-15T14:30:00",
+    "origin": "Boston",
+    "destination": "New York",
+    "cost": 72.00
+  },
+  {
+    "timeStart": "2024-12-15T14:00:00",
+    "timeEnd": "2024-12-15T18:15:00",
+    "origin": "Boston",
+    "destination": "New York",
+    "cost": 90.00
+  },
+  {
+    "timeStart": "2024-12-15T12:00:00",
+    "timeEnd": "2024-12-15T16:30:00",
+    "origin": "Boston",
+    "destination": "New York",
+    "cost": 78.00
+  }
+]

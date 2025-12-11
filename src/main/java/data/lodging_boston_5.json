@@ -1,0 +1,37 @@
+[
+  {
+    "location": "Boston Downtown Hotel",
+    "costPerNight": 180.00,
+    "nights": 5
+  },
+  {
+    "location": "Boston Budget Inn",
+    "costPerNight": 95.00,
+    "nights": 5
+  },
+  {
+    "location": "Boston Luxury Suites",
+    "costPerNight": 285.00,
+    "nights": 5
+  },
+  {
+    "location": "Boston Midtown Lodge",
+    "costPerNight": 135.00,
+    "nights": 5
+  },
+  {
+    "location": "Boston Harbor View",
+    "costPerNight": 210.00,
+    "nights": 5
+  },
+  {
+    "location": "Boston Economy Motel",
+    "costPerNight": 75.00,
+    "nights": 5
+  },
+  {
+    "location": "Boston Boutique Hotel",
+    "costPerNight": 165.00,
+    "nights": 5
+  }
+]

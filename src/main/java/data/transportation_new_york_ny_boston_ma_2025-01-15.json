@@ -1,0 +1,102 @@
+[
+  {
+    "provider": "FlixBus US",
+    "price": "$42.98",
+    "departTime": "5:00 PM",
+    "departLocation": "145 Canal St",
+    "arriveTime": "10:00 PM",
+    "arriveLocation": "Boston South Station - 700 Atlantic Avenue",
+    "duration": "5h 0m",
+    "transfers": "0 transfers"
+  },
+  {
+    "provider": "OurBus",
+    "price": "$27.00",
+    "departTime": "5:30 PM",
+    "departLocation": "Port Authority Bus Terminal, Gate 21",
+    "arriveTime": "10:00 PM",
+    "arriveLocation": "177 Huntington Ave",
+    "duration": "4h 30m",
+    "transfers": "0 transfers"
+  },
+  {
+    "provider": "Amtrak Northeast Regional",
+    "price": "$120.00",
+    "departTime": "5:07 PM",
+    "departLocation": "NY Moynihan Train Hall at Penn Station",
+    "arriveTime": "9:36 PM",
+    "arriveLocation": "South Station",
+    "duration": "4h 29m",
+    "transfers": "0 transfers"
+  },
+  {
+    "provider": "Peter Pan Lines",
+    "price": "$47.99",
+    "departTime": "6:00 PM",
+    "departLocation": "Port Authority Bus Station",
+    "arriveTime": "10:50 PM",
+    "arriveLocation": "South Station Bus Terminal",
+    "duration": "4h 50m",
+    "transfers": "0 transfers"
+  },
+  {
+    "provider": "Greyhound",
+    "price": "$44.98",
+    "departTime": "5:45 PM",
+    "departLocation": "Port Authority - 625 8th Ave",
+    "arriveTime": "10:40 PM",
+    "arriveLocation": "Boston South Station - 700 Atlantic Avenue",
+    "duration": "4h 55m",
+    "transfers": "0 transfers"
+  },
+  {
+    "provider": "Amtrak Acela",
+    "price": "$127.00",
+    "departTime": "7:10 PM",
+    "departLocation": "NY Moynihan Train Hall at Penn Station",
+    "arriveTime": "11:03 PM",
+    "arriveLocation": "South Station",
+    "duration": "3h 53m",
+    "transfers": "0 transfers"
+  },
+  {
+    "provider": "Go Buses",
+    "price": "$29.00",
+    "departTime": "4:00 PM",
+    "departLocation": "W 30th St, btw 9th and 10th Ave, opposite 450 W 30th St",
+    "arriveTime": "8:15 PM",
+    "arriveLocation": "Alewife Bus Station",
+    "duration": "4h 15m",
+    "transfers": "0 transfers"
+  },
+  {
+    "provider": "FlixBus US",
+    "price": "$43.98",
+    "departTime": "6:30 PM",
+    "departLocation": "145 Canal St",
+    "arriveTime": "11:30 PM",
+    "arriveLocation": "Boston South Station - 700 Atlantic Avenue",
+    "duration": "5h 0m",
+    "transfers": "0 transfers"
+  },
+  {
+    "provider": "FlixBus US",
+    "price": "$42.98",
+    "departTime": "8:00 PM",
+    "departLocation": "145 Canal St",
+    "arriveTime": "1:00 AM",
+    "arriveLocation": "Boston South Station - 700 Atlantic Avenue",
+    "duration": "5h 0m",
+    "transfers": "0 transfers"
+  },
+  {
+    "provider": "FlixBus US",
+    "price": "$44.98",
+    "departTime": "4:45 PM",
+    "departLocation": "300-310 W 31 St (SW Corner of 31st & 8th Ave)",
+    "arriveTime": "9:25 PM",
+    "arriveLocation": "Boston South Station - 700 Atlantic Avenue",
+    "duration": "4h 40m",
+    "transfers": "0 transfers"
+  }
+]
